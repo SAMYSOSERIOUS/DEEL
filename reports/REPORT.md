@@ -1,6 +1,6 @@
 # Did Germany really save electricity in the 2022 energy crisis?
 
-*Generated 2026-11-01T02:50:00+00:00 from data up to 2026-11-01 01:00:00+00:00.*
+*Generated 2026-12-01T02:58:24+00:00 from data up to 2026-12-01 01:00:00+00:00.*
 
 ## The short answer
 
@@ -99,7 +99,7 @@ In winter 2022/23 the saving was 8.8% on workdays and 8.8% on weekends and holid
 
 ![Saving by hour](figures/14_saving_by_hour.png)
 
-Energy-hungry industries (Paper, Chemicals, Glass, cement, ceramics, Basic metals) produced -12.6% compared with 2021 during winter 2022/23. Month by month, the saving and the drop in industrial output move together with a correlation of -0.40 (1 = in perfect step, 0 = unrelated) over 48 months.
+Energy-hungry industries (Paper, Chemicals, Glass, cement, ceramics, Basic metals) produced -12.6% compared with 2021 during winter 2022/23. Month by month, the saving and the drop in industrial output move together with a correlation of -0.39 (1 = in perfect step, 0 = unrelated) over 49 months.
 
 ![Monthly saving and industry](figures/13_monthly_and_industry.png)
 
@@ -143,7 +143,7 @@ For context: these raw yearly drops (about 4-5% a year) mix weather, the economy
 
 ## Data checks
 
-- Demand data: 103731 hours from 2014-12-31 23:00:00+00:00 to 2026-11-01 01:00:00+00:00; 12 23-hour days and 12 25-hour days (clock changes); 0 missing hours filled (no gap longer than 2 hours allowed).
+- Demand data: 104451 hours from 2014-12-31 23:00:00+00:00 to 2026-12-01 01:00:00+00:00; 12 23-hour days and 12 25-hour days (clock changes); 0 missing hours filled (no gap longer than 2 hours allowed).
 - Cross-check with Open Power System Data (2015-01-01 to 2020-09-30): daily correlation 0.9883, SMARD is on average 1.028× OPSD (different definition of 'load', steady over the years: 2015: 1.0469, 2016: 1.0348, 2017: 1.0298, 2018: 1.0207, 2019: 1.0141, 2020: 1.0235).
 
 ## Exploring the data (step 2)

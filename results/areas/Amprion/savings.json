@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-11-01T02:50:52+00:00",
+  "generated_utc": "2026-12-01T02:59:25+00:00",
   "area": "Amprion",
   "data": {
     "first_hour_utc": "2014-12-31 23:00:00+00:00",
-    "last_hour_utc": "2026-11-01 01:00:00+00:00",
-    "hours": 103731
+    "last_hour_utc": "2026-12-01 01:00:00+00:00",
+    "hours": 104451
   },
   "settings": {
     "main_cutoff": "2022-09-01",
@@ -29,8 +29,8 @@
     "saving_twh": 11.597255870894372,
     "saving_pct": 12.19079615842964,
     "low_pct": 7.468298256712669,
-    "high_pct": 16.454661188494235,
-    "typical_error_pct": 2.7445669064627083
+    "high_pct": 16.454661188494224,
+    "typical_error_pct": 2.7445669064627065
   },
   "latest_complete_winter": {
     "winter": "2025/26",
@@ -39,12 +39,12 @@
     "hours": 4368,
     "years_ahead": 3.08,
     "actual_twh": 91.16732186,
-    "expected_twh": 94.64532002734778,
-    "saving_twh": 3.477998167347774,
-    "saving_pct": 3.67477035984749,
+    "expected_twh": 94.6453200273478,
+    "saving_twh": 3.477998167347789,
+    "saving_pct": 3.6747703598475012,
     "low_pct": -1.5057309424848953,
-    "high_pct": 8.352159064072906,
-    "typical_error_pct": 2.7445669064627083
+    "high_pct": 8.352159064072895,
+    "typical_error_pct": 2.7445669064627065
   },
   "verdict": "In winter 2022/23 (October to March), Germany's grid delivered 12.2% less electricity than the weather and calendar predicted (90% range 7.5% to 16.5%), about 11.6 TWh. By 2025/26 the gap was 3.7% and its range includes zero, so demand may have come back. Counting only dark hours (when rooftop solar can't hide demand), the 2022/23 saving was 13.0%.",
   "winters": [
@@ -59,8 +59,8 @@
       "saving_twh": -0.020764943230599166,
       "saving_pct": -0.02187663038863974,
       "low_pct": -5.401188614187591,
-      "high_pct": 4.835014940741256,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 4.8350149407412335,
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2022/23",
@@ -73,8 +73,8 @@
       "saving_twh": 11.597255870894372,
       "saving_pct": 12.19079615842964,
       "low_pct": 7.468298256712669,
-      "high_pct": 16.454661188494235,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 16.454661188494224,
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2023/24",
@@ -87,8 +87,8 @@
       "saving_twh": 7.744349119479835,
       "saving_pct": 8.146235877087582,
       "low_pct": 3.206216045932919,
-      "high_pct": 12.606497849512778,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 12.606497849512754,
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2024/25",
@@ -97,12 +97,12 @@
       "hours": 4368,
       "years_ahead": 2.08,
       "actual_twh": 87.552416,
-      "expected_twh": 94.63343129789901,
-      "saving_twh": 7.0810152978990075,
-      "saving_pct": 7.482572702672585,
-      "low_pct": 2.50686016720556,
-      "high_pct": 11.975061025836997,
-      "typical_error_pct": 2.7445669064627083
+      "expected_twh": 94.63343129789902,
+      "saving_twh": 7.081015297899023,
+      "saving_pct": 7.482572702672597,
+      "low_pct": 2.5068601672055713,
+      "high_pct": 11.975061025836986,
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2025/26",
@@ -111,12 +111,12 @@
       "hours": 4368,
       "years_ahead": 3.08,
       "actual_twh": 91.16732186,
-      "expected_twh": 94.64532002734778,
-      "saving_twh": 3.477998167347774,
-      "saving_pct": 3.67477035984749,
+      "expected_twh": 94.6453200273478,
+      "saving_twh": 3.477998167347789,
+      "saving_pct": 3.6747703598475012,
       "low_pct": -1.5057309424848953,
-      "high_pct": 8.352159064072906,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 8.352159064072895,
+      "typical_error_pct": 2.7445669064627065
     }
   ],
   "check_winters": [
@@ -125,32 +125,32 @@
       "kind": "check (normal winter)",
       "saving_pct": -3.5537270710846336,
       "low_pct": -9.122986754733574,
-      "high_pct": 1.4746651278458756,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 1.4746651278458534,
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2017/18",
       "kind": "check (normal winter)",
-      "saving_pct": -1.0786276567293696,
-      "low_pct": -6.5147731418721655,
+      "saving_pct": -1.0786276567293474,
+      "low_pct": -6.514773141872143,
       "high_pct": 3.8295779401469443,
-      "typical_error_pct": 2.7445669064627083
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2018/19",
       "kind": "check (normal winter)",
       "saving_pct": 0.3568009568495456,
       "low_pct": -5.0021452334685135,
-      "high_pct": 5.195304590824157,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 5.195304590824135,
+      "typical_error_pct": 2.7445669064627065
     },
     {
       "winter": "2019/20",
       "kind": "check (normal winter)",
       "saving_pct": 3.0335222650593074,
       "low_pct": -2.181466228246598,
-      "high_pct": 7.742048882024443,
-      "typical_error_pct": 2.7445669064627083
+      "high_pct": 7.742048882024422,
+      "typical_error_pct": 2.7445669064627065
     }
   ],
   "backtests": [
@@ -161,7 +161,7 @@
       "cutoff": "2016-08-31",
       "hours": 4368,
       "error_pct": 3.5537270710846336,
-      "hourly_mape": 3.776464988795605,
+      "hourly_mape": 3.7764649887956048,
       "daily_mape": 3.5323334655578216,
       "baseline_last_year_error_pct": 4.17719315892946,
       "baseline_last_year_hourly_mape": 5.266349100346403,
@@ -173,7 +173,7 @@
       "horizon_years": 0.082,
       "cutoff": "2017-08-31",
       "hours": 4368,
-      "error_pct": 1.0786276567293696,
+      "error_pct": 1.0786276567293474,
       "hourly_mape": 3.823582689384826,
       "daily_mape": 3.433265178925445,
       "baseline_last_year_error_pct": 0.3626516053883089,
@@ -226,7 +226,7 @@
       "cutoff": "2016-08-31",
       "hours": 4368,
       "error_pct": 3.2936799900317393,
-      "hourly_mape": 4.080237558082827,
+      "hourly_mape": 4.0802375580828265,
       "daily_mape": 3.764390809018381,
       "baseline_last_year_error_pct": -1.0441273458660527,
       "baseline_last_year_hourly_mape": 4.9186625118192975,
@@ -240,7 +240,7 @@
       "hours": 4392,
       "error_pct": -3.0335222650593074,
       "hourly_mape": 3.988988726185551,
-      "daily_mape": 3.568243887414204,
+      "daily_mape": 3.5682438874142046,
       "baseline_last_year_error_pct": -2.962511532849399,
       "baseline_last_year_hourly_mape": 5.1333817775252815,
       "baseline_avg_years_error_pct": -2.276710814189775
@@ -252,7 +252,7 @@
       "cutoff": "2018-08-31",
       "hours": 4392,
       "error_pct": -3.264157526586775,
-      "hourly_mape": 4.349306183240149,
+      "hourly_mape": 4.34930618324015,
       "daily_mape": 3.9382235889960517,
       "baseline_last_year_error_pct": -2.962511532849399,
       "baseline_last_year_hourly_mape": 5.1333817775252815,
@@ -265,7 +265,7 @@
       "cutoff": "2017-08-31",
       "hours": 4392,
       "error_pct": -2.6797744045060967,
-      "hourly_mape": 4.110608289766415,
+      "hourly_mape": 4.110608289766416,
       "daily_mape": 3.7022948836016534,
       "baseline_last_year_error_pct": -2.962511532849399,
       "baseline_last_year_hourly_mape": 5.1333817775252815,
@@ -286,19 +286,19 @@
     }
   ],
   "error_model": {
-    "a": 0.0007532647504050281,
+    "a": 0.0007532647504050272,
     "b": 0.0,
     "n": 10,
-    "drift_intercept": 0.003547355402458187,
-    "drift_per_year": -0.00019267417421977906,
+    "drift_intercept": 0.003547355402458143,
+    "drift_per_year": -0.00019267417421975613,
     "rms_by_gap": {
-      "0": 0.024042658948752196,
+      "0": 0.02404265894875217,
       "1": 0.03094050726807379,
       "2": 0.030024588869609424,
       "3": 0.002178301899508961
     },
     "mean_by_gap": {
-      "0": 0.003105078764762874,
+      "0": 0.003105078764762821,
       "1": 0.004217498454975506,
       "2": 0.003069527927628213,
       "3": 0.002178301899508961
@@ -317,8 +317,8 @@
         "saving_twh": -0.020764943230599166,
         "saving_pct": -0.02187663038863974,
         "low_pct": -5.401188614187591,
-        "high_pct": 4.835014940741256,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 4.8350149407412335,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2022/23",
@@ -331,8 +331,8 @@
         "saving_twh": 11.597255870894372,
         "saving_pct": 12.19079615842964,
         "low_pct": 7.468298256712669,
-        "high_pct": 16.454661188494235,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 16.454661188494224,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2023/24",
@@ -345,8 +345,8 @@
         "saving_twh": 7.744349119479835,
         "saving_pct": 8.146235877087582,
         "low_pct": 3.206216045932919,
-        "high_pct": 12.606497849512778,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 12.606497849512754,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2024/25",
@@ -355,12 +355,12 @@
         "hours": 4368,
         "years_ahead": 2.08,
         "actual_twh": 87.552416,
-        "expected_twh": 94.63343129789901,
-        "saving_twh": 7.0810152978990075,
-        "saving_pct": 7.482572702672585,
-        "low_pct": 2.50686016720556,
-        "high_pct": 11.975061025836997,
-        "typical_error_pct": 2.7445669064627083
+        "expected_twh": 94.63343129789902,
+        "saving_twh": 7.081015297899023,
+        "saving_pct": 7.482572702672597,
+        "low_pct": 2.5068601672055713,
+        "high_pct": 11.975061025836986,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2025/26",
@@ -369,12 +369,12 @@
         "hours": 4368,
         "years_ahead": 3.08,
         "actual_twh": 91.16732186,
-        "expected_twh": 94.64532002734778,
-        "saving_twh": 3.477998167347774,
-        "saving_pct": 3.67477035984749,
+        "expected_twh": 94.6453200273478,
+        "saving_twh": 3.477998167347789,
+        "saving_pct": 3.6747703598475012,
         "low_pct": -1.5057309424848953,
-        "high_pct": 8.352159064072906,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 8.352159064072895,
+        "typical_error_pct": 2.7445669064627065
       }
     ],
     "Dec-Feb only": [
@@ -389,8 +389,8 @@
         "saving_twh": -0.030812060899734497,
         "saving_pct": -0.06441871929803167,
         "low_pct": -5.4460186742528505,
-        "high_pct": 4.794538623041156,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 4.7945386230411335,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2022/23",
@@ -403,8 +403,8 @@
         "saving_twh": 6.018067858398989,
         "saving_pct": 12.563329753768592,
         "low_pct": 7.860867213327438,
-        "high_pct": 16.80910518843547,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 16.80910518843546,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2023/24",
@@ -413,12 +413,12 @@
         "hours": 2184,
         "years_ahead": 1.08,
         "actual_twh": 44.404314,
-        "expected_twh": 48.10013326363126,
-        "saving_twh": 3.6958192636312543,
-        "saving_pct": 7.68359464489401,
-        "low_pct": 2.718693341721634,
-        "high_pct": 12.166321685730196,
-        "typical_error_pct": 2.7445669064627083
+        "expected_twh": 48.100133263631264,
+        "saving_twh": 3.695819263631262,
+        "saving_pct": 7.683594644894032,
+        "low_pct": 2.7186933417216563,
+        "high_pct": 12.166321685730209,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2024/25",
@@ -431,8 +431,8 @@
         "saving_twh": 2.6298197114185466,
         "saving_pct": 5.525477324292972,
         "low_pct": 0.4445095489021944,
-        "high_pct": 10.112998857864685,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 10.112998857864664,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2025/26",
@@ -445,8 +445,8 @@
         "saving_twh": 0.6067899500632211,
         "saving_pct": 1.2799091379698702,
         "low_pct": -4.02939104421145,
-        "high_pct": 6.073588214605974,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 6.073588214605952,
+        "typical_error_pct": 2.7445669064627065
       }
     ],
     "dark hours only (no solar)": [
@@ -461,8 +461,8 @@
         "saving_twh": 0.0034212488925606014,
         "saving_pct": 0.006756354468484549,
         "low_pct": -5.37101570862748,
-        "high_pct": 4.862257556736149,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 4.862257556736127,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2022/23",
@@ -475,8 +475,8 @@
         "saving_twh": 6.621871077671819,
         "saving_pct": 13.048368521746657,
         "low_pct": 8.37199202313046,
-        "high_pct": 17.270591301902073,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 17.27059130190205,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2023/24",
@@ -489,8 +489,8 @@
         "saving_twh": 4.21528636625158,
         "saving_pct": 8.325356606591638,
         "low_pct": 3.394970130851105,
-        "high_pct": 12.776920782188272,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 12.77692078218825,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2024/25",
@@ -503,8 +503,8 @@
         "saving_twh": 3.710703648422524,
         "saving_pct": 7.34007161122916,
         "low_pct": 2.3566951740765174,
-        "high_pct": 11.839479544115205,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 11.839479544115195,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2025/26",
@@ -517,8 +517,8 @@
         "saving_twh": 1.5687531660733893,
         "saving_pct": 3.1094775607385494,
         "low_pct": -2.101425953900238,
-        "high_pct": 7.8143159182169075,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 7.814315918216885,
+        "typical_error_pct": 2.7445669064627065
       }
     ],
     "corrected for known model bias (trend)": [
@@ -533,8 +533,8 @@
         "saving_twh": -0.020764943230599166,
         "saving_pct": -0.02187663038863974,
         "low_pct": -5.401188614187591,
-        "high_pct": 4.835014940741256,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 4.8350149407412335,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2022/23",
@@ -547,8 +547,8 @@
         "saving_twh": 11.928597303517595,
         "saving_pct": 12.495573445644704,
         "low_pct": 7.789466879190954,
-        "high_pct": 16.74463901096004,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 16.744639010960015,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2023/24",
@@ -561,8 +561,8 @@
         "saving_twh": 8.05716095485121,
         "saving_pct": 8.447484808149131,
         "low_pct": 3.5236665524853383,
-        "high_pct": 12.893118646776236,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 12.893118646776225,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2024/25",
@@ -575,8 +575,8 @@
         "saving_twh": 7.374149755031407,
         "saving_pct": 7.768267709232446,
         "low_pct": 2.8079202381320667,
-        "high_pct": 12.246883170618805,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 12.246883170618784,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2025/26",
@@ -589,8 +589,8 @@
         "saving_twh": 3.7529480435401052,
         "saving_pct": 3.95378989898989,
         "low_pct": -1.2117053546540912,
-        "high_pct": 8.617629890738643,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 8.61762989073862,
+        "typical_error_pct": 2.7445669064627065
       }
     ],
     "dark hours + bias corrected (most cautious)": [
@@ -605,8 +605,8 @@
         "saving_twh": 0.0034212488925606014,
         "saving_pct": 0.006756354468484549,
         "low_pct": -5.37101570862748,
-        "high_pct": 4.862257556736149,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 4.862257556736127,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2022/23",
@@ -619,8 +619,8 @@
         "saving_twh": 6.79867180099535,
         "saving_pct": 13.350243333749379,
         "low_pct": 8.690102071348694,
-        "high_pct": 17.557807588396713,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 17.557807588396702,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2023/24",
@@ -633,8 +633,8 @@
         "saving_twh": 4.381930134103827,
         "saving_pct": 8.626093721721107,
         "low_pct": 3.711881295317465,
-        "high_pct": 13.06305461642754,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 13.063054616427516,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2024/25",
@@ -647,8 +647,8 @@
         "saving_twh": 3.867340313975677,
         "saving_pct": 7.62628231909196,
         "low_pct": 2.6582986814204457,
-        "high_pct": 12.111792348625094,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 12.111792348625084,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2025/26",
@@ -661,8 +661,8 @@
         "saving_twh": 1.7153550591118112,
         "saving_pct": 3.390210598735388,
         "low_pct": -1.8055947129260286,
-        "high_pct": 8.081417039158012,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 8.08141703915799,
+        "typical_error_pct": 2.7445669064627065
       }
     ],
     "simple average of 2017-19 (no weather adjustment)": [
@@ -677,8 +677,8 @@
         "saving_twh": 2.147676229166657,
         "saving_pct": 2.2121192108730425,
         "low_pct": -3.0470454511048572,
-        "high_pct": 6.960531757844468,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 6.960531757844446,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2022/23",
@@ -691,8 +691,8 @@
         "saving_twh": 13.5785085625,
         "saving_pct": 13.982246588150659,
         "low_pct": 9.356095316687297,
-        "high_pct": 18.159121843724613,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 18.15912184372459,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2023/24",
@@ -705,8 +705,8 @@
         "saving_twh": 10.2208370625,
         "saving_pct": 10.478279637275435,
         "low_pct": 5.663680277806971,
-        "high_pct": 14.825301545987191,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 14.82530154598718,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2024/25",
@@ -719,8 +719,8 @@
         "saving_twh": 9.5699935625,
         "saving_pct": 9.853538030624687,
         "low_pct": 5.005339221469307,
-        "high_pct": 14.2308963251922,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 14.230896325192187,
+        "typical_error_pct": 2.7445669064627065
       },
       {
         "winter": "2025/26",
@@ -733,8 +733,8 @@
         "saving_twh": 5.957289702500001,
         "saving_pct": 6.133656142003163,
         "low_pct": 1.0853970470792729,
-        "high_pct": 10.691645550473972,
-        "typical_error_pct": 2.7445669064627083
+        "high_pct": 10.69164555047395,
+        "typical_error_pct": 2.7445669064627065
       }
     ]
   },
@@ -763,15 +763,15 @@
     {
       "winter": "2024/25",
       "raw_change_vs_normal_winters_pct": -9.25615407595325,
-      "explained_by_weather_and_calendar_pct": -1.9528729478833329,
-      "saving_pct": 7.482572702672585,
-      "unexplained_rest_pct": 0.17929157460266865
+      "explained_by_weather_and_calendar_pct": -1.9528729478833107,
+      "saving_pct": 7.482572702672597,
+      "unexplained_rest_pct": 0.179291574602658
     },
     {
       "winter": "2025/26",
       "raw_change_vs_normal_winters_pct": -5.509478936916823,
-      "explained_by_weather_and_calendar_pct": -1.9405553583088597,
-      "saving_pct": 3.67477035984749,
+      "explained_by_weather_and_calendar_pct": -1.9405553583088486,
+      "saving_pct": 3.6747703598475012,
       "unexplained_rest_pct": 0.10584678123952695
     }
   ],
@@ -1031,7 +1031,7 @@
     {
       "month": "2022-01",
       "actual": 16651346.5,
-      "expected": 16644633.213780738,
+      "expected": 16644633.21378074,
       "hours": 744,
       "saving_pct": -0.040333037880957434
     },
@@ -1429,17 +1429,24 @@
     },
     {
       "month": "2026-10",
-      "actual": 14493435.05,
-      "expected": 15789649.35791843,
+      "actual": 14495324.97,
+      "expected": 15782326.9319268,
       "hours": 745,
-      "saving_pct": 8.209265947178135
+      "saving_pct": 8.154703469760616
     },
     {
       "month": "2026-11",
-      "actual": 46802.92,
-      "expected": 50031.08004404115,
+      "actual": 15863420.56,
+      "expected": 15608636.153795835,
+      "hours": 720,
+      "saving_pct": -1.6323297160220296
+    },
+    {
+      "month": "2026-12",
+      "actual": 61682.53,
+      "expected": 59124.79694669176,
       "hours": 3,
-      "saving_pct": 6.4523093269213465
+      "saving_pct": -4.325990422621406
     }
   ],
   "profile_2022_23": {

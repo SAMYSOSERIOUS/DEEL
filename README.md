@@ -21,7 +21,7 @@ In winter 2022/23 (October to March), Germany's grid delivered 8.8% less electri
 
 Raw yearly totals match the Bundesnetzagentur's published figures to within 0.39%.
 
-*Updated automatically on 2026-11-01. Full report: [reports/REPORT.md](reports/REPORT.md)*
+*Updated automatically on 2026-12-01. Full report: [reports/REPORT.md](reports/REPORT.md)*
 <!-- HEADLINE:END -->
 
 In winter 2022/23 Germany was asked to save energy, and electricity use did fall. But was that a real

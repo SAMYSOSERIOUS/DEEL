@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-11-01T02:51:10+00:00",
+  "generated_utc": "2026-12-01T02:59:47+00:00",
   "area": "TransnetBW",
   "data": {
     "first_hour_utc": "2014-12-31 23:00:00+00:00",
-    "last_hour_utc": "2026-11-01 01:00:00+00:00",
-    "hours": 103731
+    "last_hour_utc": "2026-12-01 01:00:00+00:00",
+    "hours": 104451
   },
   "settings": {
     "main_cutoff": "2022-09-01",
@@ -162,7 +162,7 @@
       "hours": 4368,
       "error_pct": 1.5544298678275448,
       "hourly_mape": 3.9598432168660866,
-      "daily_mape": 3.065001755443446,
+      "daily_mape": 3.065001755443447,
       "baseline_last_year_error_pct": 2.5349852443397713,
       "baseline_last_year_hourly_mape": 7.553147657058354,
       "baseline_avg_years_error_pct": 3.052049104716259
@@ -174,7 +174,7 @@
       "cutoff": "2017-08-31",
       "hours": 4368,
       "error_pct": 2.1602905729204425,
-      "hourly_mape": 3.377956809686923,
+      "hourly_mape": 3.3779568096869226,
       "daily_mape": 2.515890530859739,
       "baseline_last_year_error_pct": 0.9865580945313868,
       "baseline_last_year_hourly_mape": 6.491329042344931,
@@ -201,7 +201,7 @@
       "hours": 4368,
       "error_pct": -0.03809370574504589,
       "hourly_mape": 2.30318946813958,
-      "daily_mape": 1.6359579778729174,
+      "daily_mape": 1.635957977872918,
       "baseline_last_year_error_pct": -1.0908935196609404,
       "baseline_last_year_hourly_mape": 5.8962052125729425,
       "baseline_avg_years_error_pct": 1.2396671543853044
@@ -213,8 +213,8 @@
       "cutoff": "2017-08-31",
       "hours": 4368,
       "error_pct": 1.8385050384311041,
-      "hourly_mape": 3.2717055713745453,
-      "daily_mape": 2.4827704257895973,
+      "hourly_mape": 3.271705571374545,
+      "daily_mape": 2.4827704257895964,
       "baseline_last_year_error_pct": -1.0908935196609404,
       "baseline_last_year_hourly_mape": 5.8962052125729425,
       "baseline_avg_years_error_pct": 1.2396671543853044
@@ -239,7 +239,7 @@
       "cutoff": "2019-08-31",
       "hours": 4392,
       "error_pct": -2.8372300313368126,
-      "hourly_mape": 3.575924762364523,
+      "hourly_mape": 3.575924762364525,
       "daily_mape": 3.2250880953442804,
       "baseline_last_year_error_pct": -3.5345946079626156,
       "baseline_last_year_hourly_mape": 5.966160350822777,
@@ -286,11 +286,11 @@
     }
   ],
   "error_model": {
-    "a": 0.0005286666451992245,
+    "a": 0.0005286666451992244,
     "b": 0.0,
     "n": 10,
     "drift_intercept": 0.004485784062698866,
-    "drift_per_year": -0.0009182645360444604,
+    "drift_per_year": -0.0009182645360444596,
     "rms_by_gap": {
       "0": 0.019451499270352,
       "1": 0.027343070292826323,
@@ -863,9 +863,9 @@
     {
       "month": "2020-01",
       "actual": 5634886.25,
-      "expected": 5627700.416695814,
+      "expected": 5627700.416695815,
       "hours": 744,
-      "saving_pct": -0.12768684848376566
+      "saving_pct": -0.12768684848374345
     },
     {
       "month": "2020-02",
@@ -1024,9 +1024,9 @@
     {
       "month": "2021-12",
       "actual": 5423105.0,
-      "expected": 5424948.9579970855,
+      "expected": 5424948.957997086,
       "hours": 744,
-      "saving_pct": 0.03399032896646004
+      "saving_pct": 0.03399032896647114
     },
     {
       "month": "2022-01",
@@ -1241,9 +1241,9 @@
     {
       "month": "2024-07",
       "actual": 4669835.25,
-      "expected": 4967486.802349989,
+      "expected": 4967486.80234999,
       "hours": 744,
-      "saving_pct": 5.991994829441283
+      "saving_pct": 5.991994829441294
     },
     {
       "month": "2024-08",
@@ -1429,17 +1429,24 @@
     },
     {
       "month": "2026-10",
-      "actual": 4900362.25,
-      "expected": 5264840.698583142,
+      "actual": 4900239.25,
+      "expected": 5264755.67620939,
       "hours": 745,
-      "saving_pct": 6.922877052694664
+      "saving_pct": 6.9237102085588305
     },
     {
       "month": "2026-11",
-      "actual": 14675.0,
-      "expected": 15921.666182152852,
+      "actual": 5302430.0,
+      "expected": 5520365.820349777,
+      "hours": 720,
+      "saving_pct": 3.9478510562904745
+    },
+    {
+      "month": "2026-12",
+      "actual": 19862.5,
+      "expected": 21021.40280139759,
       "hours": 3,
-      "saving_pct": 7.829998241957137
+      "saving_pct": 5.512966058195423
     }
   ],
   "profile_2022_23": {
