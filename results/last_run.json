@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-04T03:22:34+00:00",
+  "started_utc": "2026-12-05T03:20:51+00:00",
   "download": {
     "smard": "ok",
     "smard_50Hertz": "ok",
@@ -10,35 +10,35 @@
     "dwd": "ok"
   },
   "data_check": "passed",
-  "range_scale": 1.65,
-  "forecast_for": "2026-12-05",
-  "forecast_total_gwh": 1363.2,
-  "days_scored": 83,
+  "range_scale": 1.6,
+  "forecast_for": "2026-12-06",
+  "forecast_total_gwh": 1340.9,
+  "days_scored": 84,
   "areas": {
     "50Hertz": {
       "range_scale": 1.35,
-      "forecast_for": "2026-12-05",
-      "forecast_total_gwh": 288.7,
-      "days_scored": 53
+      "forecast_for": "2026-12-06",
+      "forecast_total_gwh": 282.4,
+      "days_scored": 54
     },
     "TenneT": {
-      "range_scale": 1.7,
-      "forecast_for": "2026-12-05",
-      "forecast_total_gwh": 394.2,
-      "days_scored": 53
+      "range_scale": 1.75,
+      "forecast_for": "2026-12-06",
+      "forecast_total_gwh": 386.4,
+      "days_scored": 54
     },
     "Amprion": {
       "range_scale": 2.0,
-      "forecast_for": "2026-12-05",
-      "forecast_total_gwh": 506.0,
-      "days_scored": 53
+      "forecast_for": "2026-12-06",
+      "forecast_total_gwh": 489.3,
+      "days_scored": 54
     },
     "TransnetBW": {
       "range_scale": 2.0,
-      "forecast_for": "2026-12-05",
-      "forecast_total_gwh": 165.4,
-      "days_scored": 53
+      "forecast_for": "2026-12-06",
+      "forecast_total_gwh": 161.2,
+      "days_scored": 54
     }
   },
-  "finished_utc": "2026-12-04T03:23:46+00:00"
+  "finished_utc": "2026-12-05T03:21:28+00:00"
 }
