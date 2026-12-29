@@ -1,44 +1,45 @@
 {
-  "started_utc": "2026-12-28T03:22:34+00:00",
+  "started_utc": "2026-12-29T03:27:42+00:00",
   "download": {
     "smard": "ok",
     "smard_50Hertz": "ok",
     "smard_TenneT": "ok",
     "smard_Amprion": "ok",
     "smard_TransnetBW": "ok",
-    "energy_charts_filled_hours": 0,
+    "energy_charts": "DownloadError: Could not download https://api.energy-charts.info/public_power: HTTPSConnectionPool(host='api.energy-charts.info', port=443): Read timed out. (read timeout=120)",
+    "entsoe": "ENTSO-E backup needs an API key in $ENTSOE_API_KEY",
     "dwd": "ok"
   },
   "data_check": "passed",
   "range_scale": 2.1,
-  "forecast_for": "2026-12-29",
-  "forecast_total_gwh": 1196.8,
-  "days_scored": 106,
+  "forecast_for": "2026-12-30",
+  "forecast_total_gwh": 1197.2,
+  "days_scored": 107,
   "areas": {
     "50Hertz": {
-      "range_scale": 1.55,
-      "forecast_for": "2026-12-29",
-      "forecast_total_gwh": 261.0,
-      "days_scored": 77
+      "range_scale": 1.65,
+      "forecast_for": "2026-12-30",
+      "forecast_total_gwh": 263.5,
+      "days_scored": 78
     },
     "TenneT": {
       "range_scale": 2.35,
-      "forecast_for": "2026-12-29",
-      "forecast_total_gwh": 363.2,
-      "days_scored": 76
+      "forecast_for": "2026-12-30",
+      "forecast_total_gwh": 361.0,
+      "days_scored": 77
     },
     "Amprion": {
-      "range_scale": 1.65,
-      "forecast_for": "2026-12-29",
-      "forecast_total_gwh": 434.6,
-      "days_scored": 77
+      "range_scale": 1.6,
+      "forecast_for": "2026-12-30",
+      "forecast_total_gwh": 429.7,
+      "days_scored": 78
     },
     "TransnetBW": {
       "range_scale": 1.8,
-      "forecast_for": "2026-12-29",
-      "forecast_total_gwh": 137.1,
-      "days_scored": 77
+      "forecast_for": "2026-12-30",
+      "forecast_total_gwh": 137.4,
+      "days_scored": 78
     }
   },
-  "finished_utc": "2026-12-28T03:23:17+00:00"
+  "finished_utc": "2026-12-29T03:37:53+00:00"
 }

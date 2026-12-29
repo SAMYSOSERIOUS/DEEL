@@ -1,9 +1,9 @@
 {
   "scale": 2.1,
   "days_used": 60,
-  "hours_used": 1434,
-  "coverage_before": 69.7,
-  "coverage_after": 90.2,
+  "hours_used": 1420,
+  "coverage_before": 69.9,
+  "coverage_after": 90.1,
   "target": 90,
-  "computed_utc": "2026-12-28T03:23:11+00:00"
+  "computed_utc": "2026-12-29T03:37:49+00:00"
 }
