@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-01T02:58:24+00:00",
+  "generated_utc": "2027-01-01T02:50:12+00:00",
   "area": "DE",
   "data": {
     "first_hour_utc": "2014-12-31 23:00:00+00:00",
-    "last_hour_utc": "2026-12-01 01:00:00+00:00",
-    "hours": 104451
+    "last_hour_utc": "2026-12-31 02:00:00+00:00",
+    "hours": 105172
   },
   "settings": {
     "main_cutoff": "2022-09-01",
@@ -1652,17 +1652,17 @@
     },
     {
       "month": "2026-11",
-      "actual": 42719005.23,
-      "expected": 44036284.303637214,
+      "actual": 42724109.66,
+      "expected": 44067632.4936432,
       "hours": 720,
-      "saving_pct": 2.991349280412414
+      "saving_pct": 3.0487747074613325
     },
     {
       "month": "2026-12",
-      "actual": 164898.1,
-      "expected": 163088.9625387804,
-      "hours": 3,
-      "saving_pct": -1.1092948493000687
+      "actual": 41696602.839999996,
+      "expected": 43264218.098804414,
+      "hours": 724,
+      "saving_pct": 3.62335280213405
     }
   ],
   "profile_2022_23": {
@@ -1698,14 +1698,14 @@
   },
   "industry": {
     "available": true,
-    "months": 49,
+    "months": 50,
     "series": [
       "C17",
       "C20",
       "C23",
       "C24"
     ],
-    "correlation_saving_vs_industry_drop": -0.389,
+    "correlation_saving_vs_industry_drop": -0.365,
     "industry_change_first_crisis_winter_pct": -12.579166666666667,
     "table": {
       "2022-09": {
@@ -1902,7 +1902,11 @@
       },
       "2026-09": {
         "saving_pct": 6.41,
-        "industry_change_pct": -20.53
+        "industry_change_pct": -20.3
+      },
+      "2026-10": {
+        "saving_pct": 7.62,
+        "industry_change_pct": -21.0
       }
     }
   },
@@ -1939,8 +1943,8 @@
     "load": {
       "gaps_total_hours": 0,
       "first": "2014-12-31 23:00:00+00:00",
-      "last": "2026-12-01 01:00:00+00:00",
-      "hours": 104451,
+      "last": "2026-12-31 02:00:00+00:00",
+      "hours": 105172,
       "days_23h": 12,
       "days_25h": 12
     },
